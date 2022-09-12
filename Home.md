@@ -35,6 +35,6 @@ Functional Requirements
 ![Menu](https://user-images.githubusercontent.com/90323797/189688224-1e75c49d-8197-4c8d-9fb8-e8d80fe8d2be.jpg)
 ### Junior-Chef
 ![junior-chef](https://user-images.githubusercontent.com/90323797/189688033-f45ddafa-3aa1-47d3-b8ac-56270541d39a.jpg)
-
+### Kitchen-Manager-Assigns-Tasks
 ![kitchen-manager](https://user-images.githubusercontent.com/90323797/189688111-b79f769d-455d-4080-b7a6-6077074a8e16.jpg)
 
